@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "867265694616",
+    "project_id": "rajaiblisdimas-638c8",
+    "storage_bucket": "rajaiblisdimas-638c8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:867265694616:android:3a4c3b5cfeb524784b79ed",
+        "android_client_info": {
+          "package_name": "com.example.pm12"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDU4e04MYVIHscfHtzBBhPjCntJJWS39aU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
